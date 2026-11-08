@@ -360,6 +360,12 @@
 
   <!-- Blog Posts -->
   <url>
+    <loc>https://www.advocate-pensia.com.ua/blog/vidmova-u-pryznachenni-pensii-shcho-robyty/</loc>
+    <lastmod>2026-11-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://www.advocate-pensia.com.ua/blog/minimalna-pensiya-2027/</loc>
     <lastmod>2026-11-06</lastmod>
     <changefreq>monthly</changefreq>

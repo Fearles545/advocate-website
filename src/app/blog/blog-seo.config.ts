@@ -1,4 +1,5 @@
 import { PageSEO } from '@core/services/seo.service';
+import { vidmova_u_pryznachenni_pensii_shcho_robyty } from './blog-posts/posts/vidmova-u-pryznachenni-pensii-shcho-robyty.seo';
 import { minimalna_pensiya_2027 } from './blog-posts/posts/minimalna-pensiya-2027.seo';
 import { yak_ponovyty_vyplatu_pensii } from './blog-posts/posts/yak-ponovyty-vyplatu-pensii.seo';
 import { minimalna_pensiya_2026 } from './blog-posts/posts/minimalna-pensiya-2026.seo';
@@ -65,6 +66,7 @@ import { koly_dotsilnishe_podavaty_zaiavu_na_pryznachennia_pensii_iakscho_den_na
 import { shcho_oznachaie_status_do_atrybutuvannia_pid_chas_zvernennia_do_pensiinoho_fondu_ukrainy } from './blog-posts/posts/shcho-oznachaie-status-do-atrybutuvannia-pid-chas-zvernennia-do-pensiinoho-fondu-ukrainy.seo';
 
 export const BLOG_SEO_DATA: { [key: string]: PageSEO } = {
+  ...vidmova_u_pryznachenni_pensii_shcho_robyty,
   ...minimalna_pensiya_2027,
   ...yak_ponovyty_vyplatu_pensii,
   ...minimalna_pensiya_2026,
