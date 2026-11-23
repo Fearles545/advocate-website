@@ -38,6 +38,9 @@ import { case_560_12529_26 } from './560-12529-26-case';
 import { case_420_11457_26 } from './420-11457-26-case';
 import { case_300_2859_26 } from './300-2859-26-case';
 import { case_160_14195_26 } from './160-14195-26-case';
+import { case_520_31642_26 } from './520-31642-26-case';
+import { case_160_14195_26_appeal } from './160-14195-26-case-appeal';
+import { case_520_30799_25 } from './520-30799-25-case';
 import { case_380_9255_26_appeal } from './380-9255-26-case-appeal';
 import { case_460_12796_25_appeal } from './460-12796-25-case-appeal';
 import { case_520_14841_26 } from './520-14841-26-case';
@@ -83,6 +86,9 @@ export const courtCases: CourtCase[] = [
   case_560_8236_26_appeal,
   case_300_2859_26_appeal,
   case_560_15323_26,
+  case_520_31642_26,
+  case_160_14195_26_appeal,
+  case_520_30799_25,
 ].sort((a, b) => b.date.localeCompare(a.date));
 
 /**
