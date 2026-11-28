@@ -1,7 +1,7 @@
 export const pererakhunok_pensii_chornobyltsiam_z_invalidnistiu = {
   'pererakhunok-pensii-chornobyltsiam-z-invalidnistiu': {
     title:
-      'Перерахунок пенсій чорнобильцям з інвалідністю у 2027 році: розміри та судова практика | Адвокат Поддяча Юлія Юріївна',
+      'Перерахунок пенсій чорнобильцям з інвалідністю у 2026–2027 роках: розміри та судова практика | Адвокат Поддяча Юлія Юріївна',
     description:
       "Перерахунок пенсій чорнобильцям з інвалідністю I, II та III груп. Право на 6, 8 і 10 мінімальних пенсій за віком та додаткову пенсію за шкоду здоров'ю. Розміри пенсій у 2026–2027 роках і практика Верховного Суду.",
     keywords:
@@ -43,7 +43,7 @@ export const pererakhunok_pensii_chornobyltsiam_z_invalidnistiu = {
           '@id':
             'https://www.advocate-pensia.com.ua/blog/pererakhunok-pensii-chornobyltsiam-z-invalidnistiu/#webpage',
           url: 'https://www.advocate-pensia.com.ua/blog/pererakhunok-pensii-chornobyltsiam-z-invalidnistiu/',
-          name: 'Перерахунок пенсій чорнобильцям з інвалідністю у 2027 році: розміри та судова практика | Адвокат Поддяча Юлія Юріївна',
+          name: 'Перерахунок пенсій чорнобильцям з інвалідністю у 2026–2027 роках: розміри та судова практика | Адвокат Поддяча Юлія Юріївна',
           isPartOf: { '@id': 'https://www.advocate-pensia.com.ua/#website' },
           breadcrumb: {
             '@id':
