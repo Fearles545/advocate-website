@@ -16,6 +16,7 @@ import { SocialShareComponent } from './social-share/social-share.component';
 import { RelatedArticlesComponent } from './related-articles/related-articles.component';
 import { BlogLinksComponent } from './blog-links/blog-links.component';
 import { BlogFaqComponent } from './blog-faq/blog-faq.component';
+import { keepAmountsTogether } from './keep-amounts-together';
 import { getCategoryDisplayLabel } from '../blog-categories';
 import { BlogPaginationService } from '../services/blog-pagination.service';
 import {
@@ -89,7 +90,9 @@ export class BlogPostComponent {
         responseType: 'text',
       })
       .pipe(
-        map((html) => this.sanitizer.bypassSecurityTrustHtml(html)),
+        map((html) =>
+          this.sanitizer.bypassSecurityTrustHtml(keepAmountsTogether(html))
+        ),
         finalize(() => this.isLoading.set(false))
       );
   }
