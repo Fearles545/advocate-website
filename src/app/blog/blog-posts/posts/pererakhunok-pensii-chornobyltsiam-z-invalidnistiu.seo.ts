@@ -33,7 +33,7 @@ export const pererakhunok_pensii_chornobyltsiam_z_invalidnistiu = {
             {
               '@type': 'ListItem',
               position: 3,
-              name: 'Перерахунок пенсій чорнобильцям з інвалідністю I, II та III груп у 2027 році: право на збільшення основної та додаткової пенсії з урахуванням практики Верховного Суду',
+              name: 'Перерахунок пенсій чорнобильцям з інвалідністю I, II та III груп у 2026–2027 роках: право на збільшення основної та додаткової пенсії з урахуванням практики Верховного Суду',
               item: 'https://www.advocate-pensia.com.ua/blog/pererakhunok-pensii-chornobyltsiam-z-invalidnistiu/',
             },
           ],
@@ -58,7 +58,7 @@ export const pererakhunok_pensii_chornobyltsiam_z_invalidnistiu = {
           '@id':
             'https://www.advocate-pensia.com.ua/blog/pererakhunok-pensii-chornobyltsiam-z-invalidnistiu/#blogposting',
           headline:
-            'Перерахунок пенсій чорнобильцям з інвалідністю I, II та III груп у 2027 році: право на збільшення основної та додаткової пенсії з урахуванням практики Верховного Суду',
+            'Перерахунок пенсій чорнобильцям з інвалідністю I, II та III груп у 2026–2027 роках: право на збільшення основної та додаткової пенсії з урахуванням практики Верховного Суду',
           description:
             "Перерахунок пенсій чорнобильцям з інвалідністю I, II та III груп. Право на 6, 8 і 10 мінімальних пенсій за віком та додаткову пенсію за шкоду здоров'ю. Розміри пенсій у 2026–2027 роках і практика Верховного Суду.",
           datePublished: '2026-11-30T10:00:00+02:00',
