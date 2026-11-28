@@ -17,6 +17,7 @@ import { RelatedArticlesComponent } from './related-articles/related-articles.co
 import { BlogLinksComponent } from './blog-links/blog-links.component';
 import { BlogFaqComponent } from './blog-faq/blog-faq.component';
 import { keepAmountsTogether } from './keep-amounts-together';
+import { ScrollableTablesDirective } from './scrollable-tables.directive';
 import { getCategoryDisplayLabel } from '../blog-categories';
 import { BlogPaginationService } from '../services/blog-pagination.service';
 import {
@@ -45,6 +46,7 @@ import {
     RelatedArticlesComponent,
     BlogLinksComponent,
     BlogFaqComponent,
+    ScrollableTablesDirective,
   ],
   templateUrl: './blog-post.component.html',
   styleUrl: './blog-post.component.css',

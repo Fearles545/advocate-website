@@ -552,6 +552,20 @@ a {
     overflow-x: auto;
   }
 
+  /* Swipe hint under a table wider than its wrapper (ScrollableTablesDirective) */
+  .blog-table.is-scrollable::after {
+    content: '← Гортайте таблицю вбік →';
+    content: '← Гортайте таблицю вбік →' / '';
+    position: sticky;
+    left: 0;
+    display: block;
+    padding: 0.5rem 0.75rem 0.25rem;
+    font-size: var(--font-size-body-sm);
+    font-style: italic;
+    color: var(--color-text-secondary);
+    text-align: center;
+  }
+
   table {
     width: 100%;
     border-collapse: collapse;
