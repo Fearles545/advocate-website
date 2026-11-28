@@ -378,6 +378,12 @@
 
   <!-- Blog Posts -->
   <url>
+    <loc>https://www.advocate-pensia.com.ua/blog/chornobylska-doplata-do-pensii/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://www.advocate-pensia.com.ua/blog/pererakhunok-pensii-shakhtariam-obmezhennia-indeksatsii/</loc>
     <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
