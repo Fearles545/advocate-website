@@ -93,7 +93,7 @@
   <!-- Blog List Page -->
   <url>
     <loc>https://www.advocate-pensia.com.ua/blog/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -101,7 +101,7 @@
   <!-- Court Cases List Page -->
   <url>
     <loc>https://www.advocate-pensia.com.ua/court-cases/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -323,6 +323,30 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
+  <url>
+    <loc>https://www.advocate-pensia.com.ua/court-cases/380-18147-26/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.advocate-pensia.com.ua/court-cases/200-5033-25/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.advocate-pensia.com.ua/court-cases/200-5033-25-appeal/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.advocate-pensia.com.ua/court-cases/300-7814-26/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
 
   <!-- Instructions List Page -->
   <url>
@@ -377,6 +401,30 @@
   </url>
 
   <!-- Blog Posts -->
+  <url>
+    <loc>https://www.advocate-pensia.com.ua/blog/avtomatychne-pryznachennia-pensii/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.advocate-pensia.com.ua/blog/indeksatsiia-pensii/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.advocate-pensia.com.ua/blog/minimalna-ta-maksymalna-pensiia-shakhtariam/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.advocate-pensia.com.ua/blog/pensiia-vdovam-ta-ditiam-chornobyltsiv/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
   <url>
     <loc>https://www.advocate-pensia.com.ua/blog/pererakhunok-pensii-chornobyltsiam-z-invalidnistiu/</loc>
     <lastmod>2026-11-28</lastmod>
