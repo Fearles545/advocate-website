@@ -1,4 +1,5 @@
 import { PageSEO } from '@core/services/seo.service';
+import { pensiia_vdovam_ta_ditiam_chornobyltsiv } from './blog-posts/posts/pensiia-vdovam-ta-ditiam-chornobyltsiv.seo';
 import { pererakhunok_pensii_chornobyltsiam_z_invalidnistiu } from './blog-posts/posts/pererakhunok-pensii-chornobyltsiam-z-invalidnistiu.seo';
 import { chornobylska_doplata_do_pensii } from './blog-posts/posts/chornobylska-doplata-do-pensii.seo';
 import { pererakhunok_pensii_shakhtariam_obmezhennia_indeksatsii } from './blog-posts/posts/pererakhunok-pensii-shakhtariam-obmezhennia-indeksatsii.seo';
@@ -71,6 +72,7 @@ import { koly_dotsilnishe_podavaty_zaiavu_na_pryznachennia_pensii_iakscho_den_na
 import { shcho_oznachaie_status_do_atrybutuvannia_pid_chas_zvernennia_do_pensiinoho_fondu_ukrainy } from './blog-posts/posts/shcho-oznachaie-status-do-atrybutuvannia-pid-chas-zvernennia-do-pensiinoho-fondu-ukrainy.seo';
 
 export const BLOG_SEO_DATA: { [key: string]: PageSEO } = {
+  ...pensiia_vdovam_ta_ditiam_chornobyltsiv,
   ...pererakhunok_pensii_chornobyltsiam_z_invalidnistiu,
   ...chornobylska_doplata_do_pensii,
   ...pererakhunok_pensii_shakhtariam_obmezhennia_indeksatsii,
