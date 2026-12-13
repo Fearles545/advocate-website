@@ -402,6 +402,12 @@
 
   <!-- Blog Posts -->
   <url>
+    <loc>https://www.advocate-pensia.com.ua/blog/vyplata-pensiinykh-borhiv/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://www.advocate-pensia.com.ua/blog/derzhbiudzhet-2027-pensii/</loc>
     <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>

@@ -1,4 +1,5 @@
 import { PageSEO } from '@core/services/seo.service';
+import { vyplata_pensiinykh_borhiv } from './blog-posts/posts/vyplata-pensiinykh-borhiv.seo';
 import { derzhbiudzhet_2027_pensii } from './blog-posts/posts/derzhbiudzhet-2027-pensii.seo';
 import { avtomatychne_pryznachennia_pensii } from './blog-posts/posts/avtomatychne-pryznachennia-pensii.seo';
 import { indeksatsiia_pensii } from './blog-posts/posts/indeksatsiia-pensii.seo';
@@ -76,6 +77,7 @@ import { koly_dotsilnishe_podavaty_zaiavu_na_pryznachennia_pensii_iakscho_den_na
 import { shcho_oznachaie_status_do_atrybutuvannia_pid_chas_zvernennia_do_pensiinoho_fondu_ukrainy } from './blog-posts/posts/shcho-oznachaie-status-do-atrybutuvannia-pid-chas-zvernennia-do-pensiinoho-fondu-ukrainy.seo';
 
 export const BLOG_SEO_DATA: { [key: string]: PageSEO } = {
+  ...vyplata_pensiinykh_borhiv,
   ...derzhbiudzhet_2027_pensii,
   ...avtomatychne_pryznachennia_pensii,
   ...indeksatsiia_pensii,
