@@ -21,13 +21,23 @@
         <div class="article-meta-card">
           <!-- Row 1: Date & Social Share -->
           <div class="meta-row meta-row-primary">
-            <time class="meta-date" [attr.datetime]="blog().date">
-              <mat-icon>calendar_month</mat-icon>
-              <span>{{ blog().date | date: 'dd.MM.yyyy' }}</span>
-            </time>
+            <div class="meta-dates">
+              <time class="meta-date" [attr.datetime]="blog().date">
+                <mat-icon>calendar_month</mat-icon>
+                <span>{{ blog().date | date: 'dd.MM.yyyy' }}</span>
+              </time>
+              @if (blog().updated; as updated) {
+                <time class="meta-date" [attr.datetime]="updated">
+                  <mat-icon>update</mat-icon>
+                  <span>Оновлено: {{ updated | date: 'dd.MM.yyyy' }}</span>
+                </time>
+              }
+            </div>
 
             <app-social-share
-              [shareUrl]="'https://www.advocate-pensia.com.ua/blog/' + blog()!.slug + '/'"
+              [shareUrl]="
+                'https://www.advocate-pensia.com.ua/blog/' + blog()!.slug + '/'
+              "
               [shareTitle]="blog()!.title"
             />
           </div>

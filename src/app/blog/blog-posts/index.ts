@@ -8,6 +8,8 @@ export interface Blog {
   description?: string;
   src: string[];
   date: string;
+  /** Last substantive content update (YYYY-MM-DD), shown as «Оновлено». */
+  updated?: string;
   categories?: readonly BlogCategorySlug[];
   relatedSlugs?: readonly string[];
   faq?: readonly FaqItem[];
@@ -205,6 +207,7 @@ export const blogs = [
     slug: 'minimalna-ta-maksymalna-pensiia-shakhtariam',
     src: [] as string[],
     date: '2026-12-05',
+    updated: '2026-12-13',
     categories: ['service-record', 'preferential'] as const,
     description:
       'Мінімальна та максимальна пенсія шахтарям у 2026–2027 роках. Право на 80% заробітної плати, вимоги до підземного стажу, розрахунок та перерахунок пенсії.',
@@ -249,6 +252,7 @@ export const blogs = [
     slug: 'pensiia-vdovam-ta-ditiam-chornobyltsiv',
     src: [] as string[],
     date: '2026-12-04',
+    updated: '2026-12-13',
     categories: ['service-record', 'preferential'] as const,
     description:
       "Пенсія вдовам та дітям померлих чорнобильців у 2026–2027 роках. Перерахунок пенсії у зв'язку з втратою годувальника та щомісячної компенсації. Судова практика.",
@@ -296,6 +300,7 @@ export const blogs = [
     slug: 'pererakhunok-pensii-chornobyltsiam-z-invalidnistiu',
     src: [] as string[],
     date: '2026-11-30',
+    updated: '2026-12-13',
     categories: ['service-record', 'preferential'] as const,
     description:
       "Перерахунок пенсій чорнобильцям з інвалідністю I, II та III груп. Право на 6, 8 і 10 мінімальних пенсій за віком та додаткову пенсію за шкоду здоров'ю. Розміри пенсій у 2026–2027 роках і практика Верховного Суду.",
@@ -343,6 +348,7 @@ export const blogs = [
     slug: 'chornobylska-doplata-do-pensii',
     src: [] as string[],
     date: '2026-11-29',
+    updated: '2026-12-13',
     categories: ['service-record', 'pension-by-age'] as const,
     description:
       'ПФУ припинив або зменшив чорнобильську доплату до пенсії? Хто має право на поновлення виплат за проживання на радіоактивно забруднених територіях, розміри доплат у 2026–2027 роках та практика Верховного Суду.',
@@ -390,6 +396,7 @@ export const blogs = [
     slug: 'pererakhunok-pensii-shakhtariam-obmezhennia-indeksatsii',
     src: [] as string[],
     date: '2026-11-28',
+    updated: '2026-12-13',
     categories: ['service-record', 'preferential'] as const,
     description:
       'Перерахунок пенсій шахтарям у 2026–2027 роках: мінімальний розмір пенсії, обмеження індексації Пенсійним фондом, право на збільшення пенсії та практика Верховного Суду.',
@@ -568,6 +575,7 @@ export const blogs = [
     slug: 'minimalna-pensiya-2027',
     src: [] as string[],
     date: '2026-11-06',
+    updated: '2026-12-13',
     categories: ['pension-by-age', 'service-record', 'general'] as const,
     description:
       'Мінімальна пенсія у 2027 році має зрости до 2878 грн. Дізнайтеся, кому підвищать виплати з 1 січня та як зміняться пенсійні гарантії.',
