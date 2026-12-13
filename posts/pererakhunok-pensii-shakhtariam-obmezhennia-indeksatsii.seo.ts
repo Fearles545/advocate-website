@@ -8,7 +8,7 @@ export const pererakhunok_pensii_shakhtariam_obmezhennia_indeksatsii = {
       'перерахунок пенсії шахтарям, обмеження в індексації, мінімальна пенсія шахтарям, 80% заробітної плати, стаття 8 Закону №345-VI, стаття 28 Закону №1058-IV, справа №360/948/24, постанова Верховного Суду, підземний стаж за Списком №1, недоотримана пенсія',
     type: 'article',
     publishedTime: '2026-11-28T10:00:00+02:00',
-    modifiedTime: '2026-11-28T10:00:00+02:00',
+    modifiedTime: '2026-12-13T10:00:00+02:00',
     canonical: '/blog/pererakhunok-pensii-shakhtariam-obmezhennia-indeksatsii/',
     schema: {
       '@context': 'https://schema.org',
@@ -51,7 +51,7 @@ export const pererakhunok_pensii_shakhtariam_obmezhennia_indeksatsii = {
           },
           inLanguage: 'uk-UA',
           datePublished: '2026-11-28T10:00:00+02:00',
-          dateModified: '2026-11-28T10:00:00+02:00',
+          dateModified: '2026-12-13T10:00:00+02:00',
         },
         {
           '@type': 'BlogPosting',
@@ -62,7 +62,7 @@ export const pererakhunok_pensii_shakhtariam_obmezhennia_indeksatsii = {
           description:
             'Перерахунок пенсій шахтарям у 2026–2027 роках: мінімальний розмір пенсії, обмеження індексації Пенсійним фондом, право на збільшення пенсії та практика Верховного Суду.',
           datePublished: '2026-11-28T10:00:00+02:00',
-          dateModified: '2026-11-28T10:00:00+02:00',
+          dateModified: '2026-12-13T10:00:00+02:00',
           author: {
             '@type': 'Person',
             name: 'Поддяча Юлія Юріївна',

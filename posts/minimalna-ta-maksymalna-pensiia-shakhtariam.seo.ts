@@ -8,7 +8,7 @@ export const minimalna_ta_maksymalna_pensiia_shakhtariam = {
       'мінімальна пенсія шахтарям, максимальна пенсія шахтарям, пенсія шахтарям 2027, 80% заробітної плати шахтарям, стаття 8 Закону №345-VI, підземний стаж за Списком №1, перерахунок пенсії шахтарю, справа №560/12529/26',
     type: 'article',
     publishedTime: '2026-12-05T10:00:00+02:00',
-    modifiedTime: '2026-12-05T10:00:00+02:00',
+    modifiedTime: '2026-12-13T10:00:00+02:00',
     canonical: '/blog/minimalna-ta-maksymalna-pensiia-shakhtariam/',
     schema: {
       '@context': 'https://schema.org',
@@ -51,7 +51,7 @@ export const minimalna_ta_maksymalna_pensiia_shakhtariam = {
           },
           inLanguage: 'uk-UA',
           datePublished: '2026-12-05T10:00:00+02:00',
-          dateModified: '2026-12-05T10:00:00+02:00',
+          dateModified: '2026-12-13T10:00:00+02:00',
         },
         {
           '@type': 'BlogPosting',
@@ -62,7 +62,7 @@ export const minimalna_ta_maksymalna_pensiia_shakhtariam = {
           description:
             'Мінімальна та максимальна пенсія шахтарям у 2026–2027 роках. Право на 80% заробітної плати, вимоги до підземного стажу, розрахунок та перерахунок пенсії.',
           datePublished: '2026-12-05T10:00:00+02:00',
-          dateModified: '2026-12-05T10:00:00+02:00',
+          dateModified: '2026-12-13T10:00:00+02:00',
           author: {
             '@type': 'Person',
             name: 'Поддяча Юлія Юріївна',

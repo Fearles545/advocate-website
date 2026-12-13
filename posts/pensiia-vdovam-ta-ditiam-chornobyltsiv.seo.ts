@@ -8,7 +8,7 @@ export const pensiia_vdovam_ta_ditiam_chornobyltsiv = {
       "пенсія вдовам чорнобильців, пенсія дітям померлих чорнобильців, пенсія у зв'язку з втратою годувальника, перерахунок пенсії вдові чорнобильця, стаття 54 Закону №796-XII, стаття 52 Закону №796-XII, щомісячна компенсація за втрату годувальника, постанова КМУ №1210, справа №240/1121/24, вдова ліквідатора ЧАЕС",
     type: 'article',
     publishedTime: '2026-12-04T10:00:00+02:00',
-    modifiedTime: '2026-12-04T10:00:00+02:00',
+    modifiedTime: '2026-12-13T10:00:00+02:00',
     canonical: '/blog/pensiia-vdovam-ta-ditiam-chornobyltsiv/',
     schema: {
       '@context': 'https://schema.org',
@@ -51,7 +51,7 @@ export const pensiia_vdovam_ta_ditiam_chornobyltsiv = {
           },
           inLanguage: 'uk-UA',
           datePublished: '2026-12-04T10:00:00+02:00',
-          dateModified: '2026-12-04T10:00:00+02:00',
+          dateModified: '2026-12-13T10:00:00+02:00',
         },
         {
           '@type': 'BlogPosting',
@@ -62,7 +62,7 @@ export const pensiia_vdovam_ta_ditiam_chornobyltsiv = {
           description:
             "Пенсія вдовам та дітям померлих чорнобильців у 2026–2027 роках. Перерахунок пенсії у зв'язку з втратою годувальника та щомісячної компенсації. Судова практика.",
           datePublished: '2026-12-04T10:00:00+02:00',
-          dateModified: '2026-12-04T10:00:00+02:00',
+          dateModified: '2026-12-13T10:00:00+02:00',
           author: {
             '@type': 'Person',
             name: 'Поддяча Юлія Юріївна',
