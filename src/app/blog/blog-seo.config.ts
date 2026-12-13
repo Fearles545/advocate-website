@@ -1,4 +1,5 @@
 import { PageSEO } from '@core/services/seo.service';
+import { derzhbiudzhet_2027_pensii } from './blog-posts/posts/derzhbiudzhet-2027-pensii.seo';
 import { avtomatychne_pryznachennia_pensii } from './blog-posts/posts/avtomatychne-pryznachennia-pensii.seo';
 import { indeksatsiia_pensii } from './blog-posts/posts/indeksatsiia-pensii.seo';
 import { minimalna_ta_maksymalna_pensiia_shakhtariam } from './blog-posts/posts/minimalna-ta-maksymalna-pensiia-shakhtariam.seo';
@@ -75,6 +76,7 @@ import { koly_dotsilnishe_podavaty_zaiavu_na_pryznachennia_pensii_iakscho_den_na
 import { shcho_oznachaie_status_do_atrybutuvannia_pid_chas_zvernennia_do_pensiinoho_fondu_ukrainy } from './blog-posts/posts/shcho-oznachaie-status-do-atrybutuvannia-pid-chas-zvernennia-do-pensiinoho-fondu-ukrainy.seo';
 
 export const BLOG_SEO_DATA: { [key: string]: PageSEO } = {
+  ...derzhbiudzhet_2027_pensii,
   ...avtomatychne_pryznachennia_pensii,
   ...indeksatsiia_pensii,
   ...minimalna_ta_maksymalna_pensiia_shakhtariam,

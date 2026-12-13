@@ -93,7 +93,7 @@
   <!-- Blog List Page -->
   <url>
     <loc>https://www.advocate-pensia.com.ua/blog/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -401,6 +401,12 @@
   </url>
 
   <!-- Blog Posts -->
+  <url>
+    <loc>https://www.advocate-pensia.com.ua/blog/derzhbiudzhet-2027-pensii/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
   <url>
     <loc>https://www.advocate-pensia.com.ua/blog/avtomatychne-pryznachennia-pensii/</loc>
     <lastmod>2026-12-05</lastmod>
