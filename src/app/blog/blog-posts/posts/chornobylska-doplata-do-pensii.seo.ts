@@ -8,7 +8,7 @@ export const chornobylska_doplata_do_pensii = {
       "чорнобильська доплата до пенсії, стаття 39 Закону №796-XII, доплата за проживання на забрудненій території, зона безумовного (обов'язкового) відселення, зона гарантованого добровільного відселення, поновлення чорнобильської доплати, доплата 2 595 грн, розрахункова величина 1 600 грн, непрацюючі пенсіонери, практика Верховного Суду 2026",
     type: 'article',
     publishedTime: '2026-11-29T10:00:00+02:00',
-    modifiedTime: '2026-11-29T10:00:00+02:00',
+    modifiedTime: '2026-12-13T10:00:00+02:00',
     canonical: '/blog/chornobylska-doplata-do-pensii/',
     schema: {
       '@context': 'https://schema.org',
@@ -51,7 +51,7 @@ export const chornobylska_doplata_do_pensii = {
           },
           inLanguage: 'uk-UA',
           datePublished: '2026-11-29T10:00:00+02:00',
-          dateModified: '2026-11-29T10:00:00+02:00',
+          dateModified: '2026-12-13T10:00:00+02:00',
         },
         {
           '@type': 'BlogPosting',
@@ -62,7 +62,7 @@ export const chornobylska_doplata_do_pensii = {
           description:
             'ПФУ припинив або зменшив чорнобильську доплату до пенсії? Хто має право на поновлення виплат за проживання на радіоактивно забруднених територіях, розміри доплат у 2026–2027 роках та практика Верховного Суду.',
           datePublished: '2026-11-29T10:00:00+02:00',
-          dateModified: '2026-11-29T10:00:00+02:00',
+          dateModified: '2026-12-13T10:00:00+02:00',
           author: {
             '@type': 'Person',
             name: 'Поддяча Юлія Юріївна',

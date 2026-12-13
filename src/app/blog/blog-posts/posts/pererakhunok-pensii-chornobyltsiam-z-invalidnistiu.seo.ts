@@ -8,7 +8,7 @@ export const pererakhunok_pensii_chornobyltsiam_z_invalidnistiu = {
       "перерахунок пенсії чорнобильцям, пенсія по інвалідності чорнобильцям, стаття 54 Закону №796-XII, стаття 50 Закону №796-XII, додаткова пенсія за шкоду здоров'ю, 10 мінімальних пенсій за віком, постанова КМУ №1210, справа №580/5022/24, справа №240/1121/24, чорнобильці 1 категорії",
     type: 'article',
     publishedTime: '2026-11-30T10:00:00+02:00',
-    modifiedTime: '2026-11-30T10:00:00+02:00',
+    modifiedTime: '2026-12-13T10:00:00+02:00',
     canonical: '/blog/pererakhunok-pensii-chornobyltsiam-z-invalidnistiu/',
     schema: {
       '@context': 'https://schema.org',
@@ -51,7 +51,7 @@ export const pererakhunok_pensii_chornobyltsiam_z_invalidnistiu = {
           },
           inLanguage: 'uk-UA',
           datePublished: '2026-11-30T10:00:00+02:00',
-          dateModified: '2026-11-30T10:00:00+02:00',
+          dateModified: '2026-12-13T10:00:00+02:00',
         },
         {
           '@type': 'BlogPosting',
@@ -62,7 +62,7 @@ export const pererakhunok_pensii_chornobyltsiam_z_invalidnistiu = {
           description:
             "Перерахунок пенсій чорнобильцям з інвалідністю I, II та III груп. Право на 6, 8 і 10 мінімальних пенсій за віком та додаткову пенсію за шкоду здоров'ю. Розміри пенсій у 2026–2027 роках і практика Верховного Суду.",
           datePublished: '2026-11-30T10:00:00+02:00',
-          dateModified: '2026-11-30T10:00:00+02:00',
+          dateModified: '2026-12-13T10:00:00+02:00',
           author: {
             '@type': 'Person',
             name: 'Поддяча Юлія Юріївна',
