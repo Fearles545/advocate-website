@@ -1,4 +1,5 @@
 import { PageSEO } from '@core/services/seo.service';
+import { pererakhunok_pensii_derzhsluzhbovtsiam } from './blog-posts/posts/pererakhunok-pensii-derzhsluzhbovtsiam.seo';
 import { yak_pereviryty_rezultat_otsyfruvannia_trudovoi_knyzhky } from './blog-posts/posts/yak-pereviryty-rezultat-otsyfruvannia-trudovoi-knyzhky.seo';
 import { vyplata_pensiinykh_borhiv } from './blog-posts/posts/vyplata-pensiinykh-borhiv.seo';
 import { derzhbiudzhet_2027_pensii } from './blog-posts/posts/derzhbiudzhet-2027-pensii.seo';
@@ -78,6 +79,7 @@ import { koly_dotsilnishe_podavaty_zaiavu_na_pryznachennia_pensii_iakscho_den_na
 import { shcho_oznachaie_status_do_atrybutuvannia_pid_chas_zvernennia_do_pensiinoho_fondu_ukrainy } from './blog-posts/posts/shcho-oznachaie-status-do-atrybutuvannia-pid-chas-zvernennia-do-pensiinoho-fondu-ukrainy.seo';
 
 export const BLOG_SEO_DATA: { [key: string]: PageSEO } = {
+  ...pererakhunok_pensii_derzhsluzhbovtsiam,
   ...yak_pereviryty_rezultat_otsyfruvannia_trudovoi_knyzhky,
   ...vyplata_pensiinykh_borhiv,
   ...derzhbiudzhet_2027_pensii,
