@@ -998,7 +998,7 @@ Expandable content toggle with animated icon for "show more" patterns.
 </button>
 ```
 
-**Used in:** documents (`.show-more-btn`), seo-section (`.seo-toggle-btn`)
+**Used in:** documents (`.show-more-btn`), seo-section (`.seo-toggle-btn`), feedbacks (`.show-more-btn`, one-way: reveals the next batch and disappears after the last one)
 
 ---
 

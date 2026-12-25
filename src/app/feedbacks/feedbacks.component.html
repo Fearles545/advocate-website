@@ -29,7 +29,12 @@
 
     <div class="feedbacks-grid">
       @for (feedback of feedbacks; track $index) {
-        <article class="feedback-card">
+        <article
+          #feedbackCard
+          class="feedback-card"
+          [class.hidden]="$index >= visibleCount()"
+          tabindex="-1"
+        >
           <div class="feedback-header">
             <div class="reviewer-avatar">
               <mat-icon>person</mat-icon>
@@ -53,6 +58,17 @@
         </article>
       }
     </div>
+
+    <p class="shown-count" role="status">
+      Показано {{ visibleCount() }} з {{ feedbacks.length }}
+    </p>
+
+    @if (visibleCount() < feedbacks.length) {
+      <button type="button" class="show-more-btn" (click)="showMore()">
+        <span>Показати ще</span>
+        <mat-icon>expand_more</mat-icon>
+      </button>
+    }
 
     <!-- <div class="google-reviews-container">
       <a
