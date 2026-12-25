@@ -328,6 +328,7 @@
       bottom: 0.75rem;
       left: 50%;
       transform: translateX(-50%);
+      white-space: nowrap;
       font-size: 0.75rem;
       color: rgba(0, 39, 6, 0.25);
       font-weight: 500;
