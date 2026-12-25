@@ -230,6 +230,7 @@
     color: var(--text-color-primary);
     position: relative;
     z-index: 1;
+    white-space: pre-line;
     max-height: 180px;
     overflow-y: auto;
     padding-right: 0.5rem;
